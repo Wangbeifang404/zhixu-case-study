@@ -33,16 +33,6 @@
 
 ![落地页](assets/landing-page-hero-refined.png)
 
-学生端与教师端信息架构：
-
-![角色页面](assets/landing-page-student-teacher.png)
-
-移动端适配：
-
-![移动端](assets/landing-page-mobile.png)
-
-更细的设计推导见 `docs/` 下的设计规格。
-
 ## 说明
 
 截图为设计稿与本地测试环境，不含真实客户、学生信息或教材原文。
